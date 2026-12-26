@@ -14,7 +14,7 @@ The first stage of "Can You Crack It?", an online challenge published in 2011 by
 
 ### [`motto.txt`](puzzles/motto.txt)
 
-A ciphertext of unknown origin. The cipher, the key and the plaintext are not known.
+A university homework assignment, posted in 2008 on the Polish programming forum 4programmers.net in the thread ["Odkodowanie tekstu"](https://4programmers.net/Forum/Inne/122605-Odkodowanie_tekstu) ("Decoding a text"). Nobody solved it there: the cipher, the key and the plaintext are still not known.
 
 - **Data:** 304 bytes, written as hexadecimal values.
 - **Goal:** recover the original message.
